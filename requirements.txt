@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+requests
+# Real hardware only (not needed in mock mode):
+# pyserial
+# adafruit-circuitpython-fingerprint
+# opencv-python
